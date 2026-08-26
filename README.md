@@ -168,3 +168,10 @@ This project is intended for **defensive automation, authorized labs, monitoring
 It is not designed for unauthorized access, evasion, abuse, credential theft, spam, platform manipulation or bypassing security controls.
 
 See: [`docs/ethical_use.md`](docs/ethical_use.md)
+
+
+## Copyright
+
+Copyright (c) 2026 Tezla IA / David Vallejo.
+
+All rights reserved unless a separate license is added.
